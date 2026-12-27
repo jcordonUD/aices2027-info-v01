@@ -15,4 +15,3 @@ Practical information page (travel, venue, hotels, Bilbao) for AICES 2027, the 2
 ## Image rights
 
 - Most photos come from Wikimedia Commons (CC0, CC BY or CC BY-SA) or from the AICES website. The "Image credits" section at the foot of the page lists author, licence and source for each photo, as required by the CC BY and CC BY-SA licences.
-- **Pending permission:** the photo of The Artist Grand Hotel of Art is taken from the hotel's website and has no free licence. It is kept only because this is an unindexed test page. Permission must be obtained, or the photo replaced, before the page is reused anywhere else.
